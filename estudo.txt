@@ -1,0 +1,6 @@
+1. Python básico: variáveis, listas, funções e leitura de arquivos.
+2. Pandas: carregar CSV, selecionar colunas, tratar valores ausentes e duplicatas, converter tipos e agrupar dados (groupby).
+3. Análise exploratória (EDA): estatísticas descritivas, distribuições, tendências e gráficos.
+4. Matplotlib: criar gráficos de linhas e barras.
+5. Datas e features: extrair mês e trimestre, criar períodos e calcular variações entre anos.
+6. Interpretação dos dados: identificar dados incompletos e evitar comparações injustas entre anos com coberturas diferentes.
