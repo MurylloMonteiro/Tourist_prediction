@@ -3,7 +3,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 
-df = pd.read_csv("Datasets/chegadas_limpo.csv.gz", sep=";").dropna()
+df = pd.read_csv("Datasets/chegadas_limpo.csv", sep=";").dropna()
 
 # Soma o fluxo de chegadas por estado considerando todos os anos.
 top_5_estados = df.groupby("uf")["chegadas"].sum().sort_values(ascending=False).head(5)

@@ -15,7 +15,7 @@ O conjunto consolidado reúne chegadas por país de origem, estado, via de acess
 
 ```text
 Datasets/
-  chegadas_limpo.csv.gz       # Dados consolidados
+  chegadas_limpo.csv          # Dados consolidados
   dataset/                    # Arquivos CSV separados por ano
 src/
   EDA/
@@ -26,7 +26,7 @@ src/
 graficos/                     # Imagens geradas ao executar os scripts
 ```
 
-O CSV consolidado está comprimido como `chegadas_limpo.csv.gz` para reduzir o tamanho armazenado no Git. O pandas lê esse arquivo diretamente com `read_csv`.
+O CSV consolidado é separado por ponto e vírgula (`;`) e é lido diretamente pelos scripts com `read_csv`.
 
 As colunas do consolidado são `continente`, `pais`, `uf`, `via_acesso`, `ano`, `mes`, `mes_num` e `chegadas`. `chegadas` é a quantidade registrada para a combinação dos demais campos; os scripts somam esses registros para obter totais mensais, anuais e por categoria.
 
