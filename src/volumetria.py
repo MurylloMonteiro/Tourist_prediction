@@ -3,7 +3,7 @@ from volumetria_graficos import mostrar_graficos_volumetria
 from volumetria_modelo import prever_ano, validar_modelo
 
 # Lê apenas os campos necessários e agrega o fluxo do país por mês.
-df = pd.read_csv("Datasets/chegadas_limpo.csv", sep=";")
+df = pd.read_csv("Datasets/chegadas_limpo.csv.gz", sep=";")
 df = df.dropna(subset=["ano", "mes_num", "chegadas"])
 
 mensal = (
